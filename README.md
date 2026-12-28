@@ -33,6 +33,8 @@ Two complete examples:
 - [Maven Clinic](examples/maven-worked-example.md): what happens when a human corrects the skill.
 - [Owkin](examples/owkin-worked-example.md): a blind test, where neither of us saw the other's read first.
 
+I'll keep updating this with new tested examples.
+
 ## The judgment behind it
 
 Some of these rules were there from the start. The others came from comparing the skill's reads with my own, brand by brand, and correcting it where it was wrong.

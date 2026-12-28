@@ -1,3 +1,5 @@
+![Cover the logo. Could you still tell it's you? B2B Voice Mirror](assets/cover.png)
+
 # B2B Voice Mirror
 
 A Claude skill that describes how a B2B brand actually sounds, using quotes and counts from its own website, posts and emails. It never gives advice.
